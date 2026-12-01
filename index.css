@@ -589,6 +589,24 @@ body::before {
   color: var(--gold);
 }
 
+.referencias {
+  margin-top: 22px;
+}
+
+.referencias a {
+  color: var(--accent-hi);
+  text-decoration: underline;
+  text-decoration-color: rgba(232, 180, 90, 0.45);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.referencias a:hover,
+.referencias a:focus-visible {
+  color: var(--gold);
+  text-decoration-color: var(--gold);
+}
+
 .aot-quote {
   margin-top: 20px;
   font-style: italic;
